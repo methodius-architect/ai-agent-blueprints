@@ -9,11 +9,18 @@
 ### Visual Architecture Previews
 *(Cropped previews from the production package)*
 
+
 #### 1. BPMN 2.0 Orchestration & Separation of Concerns
 ![BPMN Architecture Preview](./preview_bpmn.png)
 
+---
+
+
 #### 2. DMN 1.3 Risk Evaluation Matrix
 ![DMN Risk Policy Preview](./dmn_risk_preview.png)
+
+---
+
 
 #### 3. Interactive Browser Spec Simulator
 ![Interactive Simulator Preview](./preview_viewer.png)
@@ -27,8 +34,10 @@
 - **Interactive HTML Spec Viewer (`.html`):** Self-contained browser simulator to walk clients through all 4 execution paths (Auto-Execute, Human Approved, Rejected + Feedback Retry Loop, and 4h Timeout Escalation).
 - **Unit-Tested Python Reference Code (`.py`):** Clean Pydantic implementation matching the BPMN/DMN logic 1:1 with built-in automated assertions.
 
+---
+
 ### Get the Full Production Package
-👉 **[Download Complete ZIP Package on Lava.top ($19)](https://app.lava.top/products/91f0fc7d-5765-483f-8470-7e6865c41315)**
+👉 **[Download Complete ZIP Package on Lava.top ($22)](https://app.lava.top/products/91f0fc7d-5765-483f-8470-7e6865c41315)**
 
 ---
 

@@ -1,4 +1,4 @@
-# Methodius — AI Agent Architecture Blueprints
+# Bounded Agentic Workflow (BAW): Human-in-the-Loop Governance
 
 ![Static Badge](https://img.shields.io/badge/Standard-BPMN_2.0-blue)
 
@@ -7,16 +7,9 @@
 ![Static Badge](https://img.shields.io/badge/Python-3.10%2B-yellow)
 
 
-Production-ready architectural specifications for AI automation engineers, solution analysts, and agencies. Stop shipping fragile prompts—deliver auditable, enterprise-grade agent workflows to your clients.
+*Stop shipping fragile prompts that hallucinate on high-stakes actions. This production-ready architectural blueprint implements the **Bounded Agentic Workflow (BAW)** standard—a deterministic-first approach for safely delegating critical operations (refunds, data mutations, VIP communications) to autonomous AI agents.*
 
 ---
-
-## Featured Blueprint: Human-in-the-Loop (HITL) Governance
-
-A complete architectural standard for safely delegating high-risk actions (refunds, data mutations, VIP communications) to autonomous AI agents without risking hallucinations, unauthorized mutations, or infinite loops.
-
-### Visual Architecture Previews
-*(Cropped previews from the production package)*
 
 #### 1. BPMN 2.0 Orchestration & Separation of Concerns
 ![BPMN Architecture Preview](./preview_bpmn.png)

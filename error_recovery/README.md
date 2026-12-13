@@ -2,6 +2,7 @@
 
 Deterministic error classification, recovery policy evaluation, and controlled fallback orchestration for LLM-backed agent workflows.
 
+![BPMN 2.0](https://img.shields.io/badge/Standard-BPMN_2.0-blue) ![DMN 1.3](https://img.shields.io/badge/Decision_Logic-OMG_DMN_1.3-green) ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-yellow)
 ## Architecture Overview
 
 This blueprint combines three layers with identical recovery semantics:

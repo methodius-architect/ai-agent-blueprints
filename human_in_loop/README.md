@@ -11,10 +11,10 @@
 
 #### 1. BPMN 2.0 Orchestration & Separation of Concerns
 ![BPMN Architecture Preview](./risk_policy_bpmn_preview.png)
----
+## ##
 #### 2. DMN 1.3 Risk Evaluation Matrix
-![DMN Risk Policy Preview](./dmn_risk_policy_preview.png)
----
+![DMN Risk Policy Preview](./dmn_risk_preview.png)
+## ##
 #### 3. Interactive Browser Spec Simulator
 ![Interactive Simulator Preview](./html_preview_viewer.png)
 

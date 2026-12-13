@@ -48,3 +48,7 @@ ai-agent-blueprints/
 └── error_recovery/
     ├── README.md
     └── *preview* assets
+```
+---
+### Custom Consulting & Questions
+Need a tailored BPMN/DMN architecture for your AI agent workflow? Open an **[Issue](https://github.com/methodius-architect/ai-agent-blueprints/issues)** in this repository.

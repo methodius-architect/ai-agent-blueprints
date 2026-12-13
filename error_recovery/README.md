@@ -40,7 +40,7 @@ This blueprint combines three layers with identical recovery semantics:
 - `orchestrator.py` — Execution loop, `AgentOutputSchema` validation, error classification, recovery handlers, and `if __name__ == "__main__":` checks.
 - `spec__error_recovery__viewer.html` — Interactive HTML specification and DMN simulator.
 
-Get the full package on Lava.top ($22): `YOUR_LAVA_TOP_PRODUCT_URL`
+Get the full package on Lava.top ($22): 👉 **[Download Complete ZIP Package on Lava.top ($22)](https://app.lava.top/products/1d99f5db-f64a-41a3-a0b3-eb6dadd0dcfe)**
 
 ## Quick Verification
 

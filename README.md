@@ -27,7 +27,7 @@
 
 ---
 
-### What’s Inside the Full Package ($19):
+### What’s Inside the Full Package ($22):
 - **BPMN 2.0 Process Model (`.bpmn` & high-res `.png`):** Built in Camunda Modeler. Clearly separates deterministic orchestration (`Orchestrator Engine`) from non-deterministic LLM reasoning (`LLM & Risk Evaluator`), featuring an `Event-Based Gateway`, message flows, state persistence (`DB`), retry caps (`<= 3`), and a `4-hour` SLA escalation timer.
 - **DMN 1.3 Decision Table (`.dmn`, `.png` & `.md`):** Ready-to-use `FIRST` hit-policy risk matrix evaluating Action Category, Financial Impact ($), LLM Confidence, and Customer Tier.
 - **System Prompt Template (`.md`):** Structured JSON prompt with a strict confidence scoring rubric (`0.00-1.00`) designed for the LLM evaluator lane.

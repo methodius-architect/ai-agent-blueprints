@@ -29,7 +29,8 @@ Deterministic error classification, recovery policy evaluation (`recovery_policy
 
 - **Folder:** `./error_recovery/`
 - **Core Stack:** BPMN 2.0 (Camunda Modeler), DMN 1.3, Python + Pydantic v2, standalone HTML spec viewer
-- **Package Price:** $22 (Lava.top)
+- **Package Price:** $22
+👉 **[Download Complete ZIP Package on Lava.top ($22)](https://app.lava.top/products/1d99f5db-f64a-41a3-a0b3-eb6dadd0dcfe)**
 
 ---
 

@@ -49,3 +49,5 @@ Run the built-in checks from the blueprint folder:
 ```bash
 python orchestrator.py
 ```
+### Custom Consulting & Questions
+Need a tailored BPMN/DMN architecture for your AI agent workflow? Open an **[Issue](https://github.com/methodius-architect/ai-agent-blueprints/issues)** in this repository.
